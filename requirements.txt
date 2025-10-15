@@ -1,0 +1,19 @@
+# Core dependencies for traffic hotspot analysis
+pyspark
+pandas
+numpy
+
+# Machine learning for DBSCAN clustering
+scikit-learn
+
+# Database connectivity
+pymongo
+pyhive
+thrift
+
+# HDFS connectivity
+hdfs3
+
+# Additional utilities
+python-dateutil
+pytz
